@@ -1,15 +1,34 @@
-# Listing Copy — Time Management System
+# Listing Copy — RoutineBlocks
 
-Draft. Nothing here is locked — copy, price, and even the structure below (one listing vs. two, naming) are all open for you to edit or redirect. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 12 pages, Adaptive = 15 pages).
+Draft. Price is still provisional, and the actual product files (page footers, cover art, build script) still say "Time Management System" — this doc covers the listing/marketing copy only. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 12 pages, Adaptive = 15 pages).
 
 **Decided:**
 1. ~~One listing or two?~~ **Two separate listings** — confirmed. Standard and Adaptive stay distinct products rather than variants of one listing, so nobody buys the wrong one by accident or misses that the other exists.
 2. ~~Price~~ **$12 each**, working number — you're still researching this, so treat it as provisional, not final. Updated both editions below to $12 (Adaptive was drafted at $14; dropped to match).
-3. ~~Origin story~~ **Included.** Both editions now carry a "Why I Built This" section (Gumroad in full, Etsy condensed) using the diagnosis-based story — ADHD, autism, complex PTSD, the prison origin, the micro-routines, the dopamine/activation-energy framing. The 1999 incident stays out of all public copy per your call; it's logged privately in the project notes only.
+3. ~~Origin story~~ **Included.** Both editions now carry a "Why I Built This" section (Gumroad in full, Etsy condensed) using the diagnosis-based story — ADHD, autism/Asperger's, complex PTSD, the prison origin, the micro-routines, the shame-as-identity framing. The 1999 incident stays out of all public copy per your call; it's logged privately in the project notes only.
+4. ~~Naming~~ **RoutineBlocks** — working name, used as the product name throughout this doc ("for now," per your call — easy to swap later since it's just find/replace across this file). "Time Management System" survives as a lowercase descriptive phrase in SEO-facing spots (Etsy title, Shopify meta) since it's a real search term worth keeping, just not the brand name anymore.
+5. ~~Download contents~~ **One merged PDF per edition, nothing else.** No per-page files — you're right that a buyer can already print a specific page range from one PDF, so separate files add a support burden (more files to keep in sync) without adding anything a buyer can't already do. Each listing delivers its own edition's PDF only; no automatic both-editions bundle file.
+6. ~~Bundle pricing~~ **$5 add-on to get the other edition** — buy one at $12, add the other for $5 more ($17 total instead of $24). Mechanics differ by platform — see "Bundle Offer" below.
 
-**Still open:**
-4. **Naming.** I kept "Time Management System" as the product name throughout since that's what the files are called, but "Blocks" is the actually distinctive, ownable piece of this (nobody else owns that word for this). Worth considering something like "The Blocks System" as the real product name, with "A Time Management System" as the subtitle — flag if you want me to redraft around that.
-5. **What's in the actual download.** Copy below assumes each listing delivers one PDF (the merged pack). Say if you want the per-page PDFs included too, or separate print-at-home vs. foldable-only files.
+---
+
+## BUNDLE OFFER (both editions)
+
+**Gumroad:** Gumroad's native post-purchase offer feature can show this automatically right after checkout — set it up once per product (Standard's page offers the $5 add-on for Adaptive, and vice versa) so it appears without any manual work per sale.
+
+**Etsy:** No native upsell mechanic, so this needs a manual line in both listings plus a short manual process:
+> *"Already own the other edition? Message me after your purchase and I'll send a $5 private listing for the other one — no need to pay full price twice."*
+
+Suggested copy to drop into both editions' Etsy descriptions, right before "INSTANT DIGITAL DOWNLOAD":
+```
+ALREADY HAVE THE OTHER EDITION?
+Message me after checkout and I'll set up a $5 private listing for it — no need to pay full price for both.
+```
+
+**Gumroad cross-sell line** (add to both editions' descriptions, right before the final "Instant PDF download" line):
+```
+Already own the other edition? Add it for just $5 more at checkout.
+```
 
 ---
 
@@ -28,7 +47,7 @@ Draft. Nothing here is locked — copy, price, and even the structure below (one
 
 ## Core copy
 
-**Title:** Time Management System — A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
+**Title:** RoutineBlocks — A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
 
 **Price:** $12 *(working number — you're still researching pricing)*
 
@@ -48,7 +67,7 @@ A printable daily system built around Blocks — small, movable groups of tasks 
 
 **gumroad_description** (markdown):
 ```
-# Time Management System
+# RoutineBlocks
 
 **A flexible, guilt-free daily system built on movable Blocks**
 
@@ -67,6 +86,8 @@ The most destructive thing any of that does is infuse your identity with shame �
 I'm also a science guy (math and physics), a follower of Christ, and a certified Peer Support Specialist, so I built this pulling from all three — organized enough to handle the ADHD-type stuff, flexible enough to never trip my own shame spiral.
 
 This system exists to cut that shame, not add to it. If you're neurodivergent, if routine has ever felt like one more thing you're failing at, or if you're early in any kind of healing journey — this was built for you first.
+
+Already own the other edition? Add it for just $5 more at checkout.
 
 ## What's Inside (12 pages)
 
@@ -106,11 +127,11 @@ Grouping related tasks together makes each one easier to remember and easier to 
 
 ## Etsy
 
-**etsy_title:** Flexible Daily Planner PDF | Printable Time Management System | ADHD-Friendly Movable Task Blocks | Digital Download
+**etsy_title:** RoutineBlocks — Flexible Daily Planner PDF | Printable Time Management System | ADHD-Friendly Movable Task Blocks | Digital Download
 
 **etsy_description:**
 ```
-TIME MANAGEMENT SYSTEM
+ROUTINEBLOCKS
 A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
 
 Most planners assume a perfect day. This one doesn't. It's built around Blocks — small groups of concrete tasks you rearrange instead of abandon when the day goes sideways. A moved Block is not a missed Block.
@@ -137,6 +158,9 @@ PERFECT FOR:
 • People who've tried rigid hour-by-hour planners and abandoned them by Wednesday
 • Printable planner fans who want something they can start using today
 
+ALREADY HAVE THE OTHER EDITION?
+Message me after checkout and I'll set up a $5 private listing for it — no need to pay full price for both.
+
 INSTANT DIGITAL DOWNLOAD:
 PDF delivered immediately after purchase. Print at home on any standard printer. No waiting, no shipping.
 ```
@@ -154,11 +178,11 @@ A 12-page printable system built around Blocks — small groups of concrete task
 
 ## Shopify
 
-**Page title (SEO):** Time Management System — Flexible Printable Planner | [Your Store Name]
+**Page title (SEO):** RoutineBlocks — A Flexible Printable Time Management System | [Your Store Name]
 
 **Meta description (≤160 char):** A printable daily system built on movable Blocks — rearrange your day instead of abandoning it. 12-page instant PDF download, print at home.
 
-**Product title:** Time Management System — A Flexible, Guilt-Free Daily Planner
+**Product title:** RoutineBlocks — A Flexible, Guilt-Free Daily Planner
 
 **Body (HTML-lite):**
 ```html
@@ -188,7 +212,7 @@ A 12-page printable system built around Blocks — small groups of concrete task
 
 ## Core copy
 
-**Title:** Time Management System — Adaptive Edition — A Capacity-Based Daily Planner for Chronic Pain & Low-Energy Days
+**Title:** RoutineBlocks — Adaptive Edition — A Capacity-Based Daily Planner for Chronic Pain & Low-Energy Days
 
 **Price:** $12 *(working number, matched to Standard — you're still researching pricing)*
 
@@ -208,7 +232,7 @@ The same Blocks system, rebuilt for bodies that don't run on a fixed schedule. H
 
 **gumroad_description** (markdown):
 ```
-# Time Management System — Adaptive Edition
+# RoutineBlocks — Adaptive Edition
 
 **A capacity-based daily system for chronic pain, limited mobility, or a body that doesn't run on a fixed schedule**
 
@@ -242,6 +266,8 @@ This Adaptive edition exists because that same problem gets worse, not better, w
 
 Pushing hard on a good day and crashing for the next three is its own kind of all-or-nothing trap. Tiering by capacity protects against that the same way movable Blocks protect against a disrupted schedule — pick the tier that matches today, not the tier you wish today were. Stop at comfortable effort, not pain onset. Choosing the lowest tier is not falling behind.
 
+Already own the Standard edition? Add this one for just $5 more at checkout.
+
 **Instant PDF download. Print it today.**
 ```
 
@@ -249,11 +275,11 @@ Pushing hard on a good day and crashing for the next three is its own kind of al
 
 ## Etsy
 
-**etsy_title:** Chronic Illness Planner PDF | Adaptive Daily System for Chronic Pain & Low Energy | Pacing Planner | Digital Download
+**etsy_title:** RoutineBlocks Adaptive — Chronic Illness Planner PDF | Pacing Planner for Chronic Pain & Low Energy | Digital Download
 
 **etsy_description:**
 ```
-TIME MANAGEMENT SYSTEM — ADAPTIVE EDITION
+ROUTINEBLOCKS — ADAPTIVE EDITION
 A Capacity-Based Daily Planner for Chronic Pain, Limited Mobility, or a Body That Doesn't Run on a Fixed Schedule
 
 Built on the same movable-Block system as our Standard edition, but Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity, not calendar. Pick whichever tier matches your body today — finishing any tier counts as done. There is no lesser version of done.
@@ -277,6 +303,9 @@ PERFECT FOR:
 • Low-energy and flare days where rigid schedules just create guilt
 • Anyone who needs "finish the day" to not mean "push through the day"
 
+ALREADY HAVE THE STANDARD EDITION?
+Message me after checkout and I'll set up a $5 private listing for this one — no need to pay full price for both.
+
 INSTANT DIGITAL DOWNLOAD:
 PDF delivered immediately after purchase. Print at home on any standard printer.
 ```
@@ -294,11 +323,11 @@ Built by someone with ADHD, autism, complex PTSD, and chronic pain from a non-fu
 
 ## Shopify
 
-**Page title (SEO):** Adaptive Time Management System — Chronic Pain Planner | [Your Store Name]
+**Page title (SEO):** RoutineBlocks Adaptive — A Time Management System for Chronic Pain | [Your Store Name]
 
 **Meta description (≤160 char):** A capacity-based printable planner for chronic pain and low-energy days — tiered Blocks, no "lesser version of done." 15-page instant PDF download.
 
-**Product title:** Time Management System — Adaptive Edition — A Capacity-Based Daily Planner
+**Product title:** RoutineBlocks — Adaptive Edition — A Capacity-Based Daily Planner
 
 **Body (HTML-lite):**
 ```html
