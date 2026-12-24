@@ -1,6 +1,6 @@
 # Listing Copy — Time Management System
 
-Draft. Nothing here is locked — copy, price, and even the structure below (one listing vs. two, naming) are all open for you to edit or redirect. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 11 pages, Adaptive = 14 pages).
+Draft. Nothing here is locked — copy, price, and even the structure below (one listing vs. two, naming) are all open for you to edit or redirect. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 12 pages, Adaptive = 15 pages).
 
 **Decided:**
 1. ~~One listing or two?~~ **Two separate listings** — confirmed. Standard and Adaptive stay distinct products rather than variants of one listing, so nobody buys the wrong one by accident or misses that the other exists.
@@ -33,10 +33,10 @@ Draft. Nothing here is locked — copy, price, and even the structure below (one
 **Price:** $12 *(working number — you're still researching pricing)*
 
 **Summary (1–2 sentences, reused across platforms):**
-A printable daily system built around Blocks — small, movable groups of tasks you rearrange instead of abandon when the day doesn't go to plan. 11 pages, instant PDF download.
+A printable daily system built around Blocks — small, movable groups of tasks you rearrange instead of abandon when the day doesn't go to plan. 12 pages, instant PDF download.
 
 **Highlights:**
-- 11-page printable system — instructions, Blocks reference, blank Blocks to build your own, Daily Organizer, foldable pocket version, AM/PM Check-In
+- 12-page printable system — instructions, Blocks reference, blank Blocks to build your own, Daily Organizer, foldable pocket version, AM/PM Check-In
 - Built on **Blocks**: small, concrete task groups (not vague categories) you can freely reorder during the day
 - "A moved Block is not a missed Block" — designed around real days, not perfect ones
 - Comes pre-filled with starter Blocks (Hygiene, Body, Power Hour, Home, Finance, and more) you can keep, edit, or wipe — plus 14 fully blank Block cards to build entirely your own
@@ -60,13 +60,15 @@ This system is built around a different unit: the **Block** — a small group of
 
 ## Why I Built This
 
-I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing down tiny lists — brush teeth, shave, shower — turned out to be the only thing that got me through. I have ADHD, I'm autistic, and I live with complex PTSD. None of that was diagnosed yet, but grouping small, concrete tasks together is still how I keep my own days from falling apart.
+I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing down tiny lists — brush teeth, shave, shower — turned out to be the only thing that got me through. I've lived with ADHD and Asperger's, plus complex PTSD, my whole adult life — none of it diagnosed yet back then, but grouping small, concrete tasks together is still how I keep my own days from falling apart.
 
-ADHD, for me, isn't a willpower problem. It's closer to a brain that treats anything boring as a threat and won't be reasoned with about it — small Blocks lower the cost of just starting. Normal planners never worked: I'd open a calendar and find two blank months, or write a to-do list I couldn't finish and feel like proof I just couldn't manage my own life.
+The most destructive thing any of that does is infuse your identity with shame — not the loud kind, but a quiet, subconscious belief that you are bad. Scheduling and routine have always been one of my own biggest shame spots: either I can't come up with one, or I can't stick to it.
 
-This system exists to cut that shame, not add to it. If you're neurodivergent, living with ADHD or autism, or you've just never found a planner that didn't turn into another thing to feel bad about — this was built for you first.
+I'm also a science guy (math and physics), a follower of Christ, and a certified Peer Support Specialist, so I built this pulling from all three — organized enough to handle the ADHD-type stuff, flexible enough to never trip my own shame spiral.
 
-## What's Inside (11 pages)
+This system exists to cut that shame, not add to it. If you're neurodivergent, if routine has ever felt like one more thing you're failing at, or if you're early in any kind of healing journey — this was built for you first.
+
+## What's Inside (12 pages)
 
 **Instructions** — exactly how the system works, start to finish, including why small concrete tasks beat vague categories.
 
@@ -114,9 +116,9 @@ A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
 Most planners assume a perfect day. This one doesn't. It's built around Blocks — small groups of concrete tasks you rearrange instead of abandon when the day goes sideways. A moved Block is not a missed Block.
 
 WHY I BUILT THIS:
-I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing tiny lists — brush teeth, shave, shower — was the only thing that got me through. I have ADHD, I'm autistic, and I live with complex PTSD. Normal planners never worked for me; this did, so I built it for anyone else whose brain doesn't run on the standard model either.
+I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing tiny lists — brush teeth, shave, shower — was the only thing that got me through. I live with ADHD, Asperger's, and complex PTSD, and scheduling has always been one of my own biggest shame spots. I'm also a science guy, a follower of Christ, and a certified Peer Support Specialist — this system pulls from all three, built to cut shame instead of adding to it.
 
-THIS PACK INCLUDES (11 PAGES):
+THIS PACK INCLUDES (12 PAGES):
 • Instructions — how the whole system works
 • Overview — a one-page map of how the pages connect
 • Blocks — pre-filled starter task library (fully editable)
@@ -147,14 +149,14 @@ PDF delivered immediately after purchase. Print at home on any standard printer.
 
 **lemonsqueezy_description:**
 ```
-An 11-page printable system built around Blocks — small groups of concrete tasks you arrange into your day and move, not abandon, when something interrupts you. Includes the full Blocks reference (pre-filled and blank versions), a Daily Organizer with optional hourly and mindfulness check-ins, a foldable pocket edition you print double-sided, and a short AM/PM Check-In page. A moved Block is not a missed Block. Instant PDF download — print at home today. Built by someone with ADHD, autism, and complex PTSD who needed exactly this and couldn't find it.
+A 12-page printable system built around Blocks — small groups of concrete tasks you arrange into your day and move, not abandon, when something interrupts you. Includes the full Blocks reference (pre-filled and blank versions), a Daily Organizer with optional hourly and mindfulness check-ins, a foldable pocket edition you print double-sided, and a short AM/PM Check-In page. A moved Block is not a missed Block. Instant PDF download — print at home today. Built by someone with ADHD, Asperger's, and complex PTSD who needed exactly this and couldn't find it.
 ```
 
 ## Shopify
 
 **Page title (SEO):** Time Management System — Flexible Printable Planner | [Your Store Name]
 
-**Meta description (≤160 char):** A printable daily system built on movable Blocks — rearrange your day instead of abandoning it. 11-page instant PDF download, print at home.
+**Meta description (≤160 char):** A printable daily system built on movable Blocks — rearrange your day instead of abandoning it. 12-page instant PDF download, print at home.
 
 **Product title:** Time Management System — A Flexible, Guilt-Free Daily Planner
 
@@ -163,8 +165,8 @@ An 11-page printable system built around Blocks — small groups of concrete tas
 <p><strong>Most planners assume a perfect day. This one doesn't.</strong></p>
 <p>Built around <strong>Blocks</strong> — small groups of concrete tasks you arrange into your day in whatever order makes sense, and move instead of abandon when life interrupts. A moved Block is not a missed Block.</p>
 <h3>Why I Built This</h3>
-<p>I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing down tiny lists — brush teeth, shave, shower — turned out to be the only thing that got me through. I have ADHD, I'm autistic, and I live with complex PTSD, and grouping small, concrete tasks together is still how I keep my own days from falling apart. This system exists to cut the shame of not finishing everything, not add to it.</p>
-<h3>What's Inside (11 pages, instant PDF download)</h3>
+<p>I built the core of this in prison, with eighteen to twenty-two hours a day and nothing in them. Writing down tiny lists — brush teeth, shave, shower — turned out to be the only thing that got me through. I live with ADHD, Asperger's, and complex PTSD, and grouping small, concrete tasks together is still how I keep my own days from falling apart. Scheduling has always been one of my biggest shame spots — I'm also a science guy, a follower of Christ, and a certified Peer Support Specialist, and this system pulls from all three, built to cut shame instead of adding to it.</p>
+<h3>What's Inside (12 pages, instant PDF download)</h3>
 <ul>
 <li>Instructions — how the whole system works</li>
 <li>Overview — a one-page map of how the pages connect</li>
@@ -191,10 +193,10 @@ An 11-page printable system built around Blocks — small groups of concrete tas
 **Price:** $12 *(working number, matched to Standard — you're still researching pricing)*
 
 **Summary:**
-The same Blocks system, rebuilt for bodies that don't run on a fixed schedule. Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity, not calendar — pick whichever tier fits today, and finishing any tier counts as done. 14 pages, instant PDF download.
+The same Blocks system, rebuilt for bodies that don't run on a fixed schedule. Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity, not calendar — pick whichever tier fits today, and finishing any tier counts as done. 15 pages, instant PDF download.
 
 **Highlights:**
-- 14-page printable system, built as its own complete edition — not a bonus page bolted onto the Standard pack
+- 15-page printable system, built as its own complete edition — not a bonus page bolted onto the Standard pack
 - Hygiene, Body, and Doctors & Diagnoses Blocks are **tiered by capacity** (flare / moderate / higher-capacity) — pick the tier that matches your body today
 - Completing *any* tier finishes the Block. There is no lesser version of done.
 - Doctors & Diagnoses replaces the standard Work/School Block — for managing appointments, symptoms, medication, and paperwork
@@ -220,7 +222,7 @@ I built the core of this system in prison, with eighteen to twenty-two hours a d
 
 This Adaptive edition exists because that same problem gets worse, not better, when your body doesn't cooperate either. I live with chronic pain from a shoulder replacement that's never fully worked, and it's kept me out of most jobs — without a job's built-in structure, managing time gets harder, not easier. A system that can't survive one bad hour was never going to survive a flare day. Tiering by capacity and moving Blocks instead of abandoning them are the same idea, applied twice.
 
-## What's Inside (14 pages)
+## What's Inside (15 pages)
 
 **Instructions (Adaptive)** — how the system works, written for a body that changes day to day.
 
@@ -259,7 +261,7 @@ Built on the same movable-Block system as our Standard edition, but Hygiene, Bod
 WHY I BUILT THIS:
 I built the core of this system in prison, with eighteen to twenty-two hours a day and nothing in them. Writing tiny lists was the only thing that got me through. I have ADHD, I'm autistic, I live with complex PTSD, and I also live with chronic pain from a shoulder replacement that still isn't fully functional. This edition exists because the same flexibility that saved my days matters even more when your body doesn't cooperate either.
 
-THIS PACK INCLUDES (14 PAGES):
+THIS PACK INCLUDES (15 PAGES):
 • Instructions & Overview (Adaptive)
 • Blocks (Adaptive) — your task library
 • Hygiene — Adaptive — 3 capacity tiers
@@ -285,7 +287,7 @@ PDF delivered immediately after purchase. Print at home on any standard printer.
 
 **lemonsqueezy_description:**
 ```
-A 14-page printable system built on the same movable-Block mechanic as our Standard edition, rebuilt for bodies that don't run on a fixed schedule. Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity — flare, moderate, or higher-capacity — and finishing any tier counts as done. Includes the shared Blocks — Relationships and blank Blocks pages, a Daily Organizer with optional check-ins, and a foldable pocket edition you print double-sided. There is no lesser version of done. Instant PDF download.
+A 15-page printable system built on the same movable-Block mechanic as our Standard edition, rebuilt for bodies that don't run on a fixed schedule. Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity — flare, moderate, or higher-capacity — and finishing any tier counts as done. Includes the shared Blocks — Relationships and blank Blocks pages, a Daily Organizer with optional check-ins, and a foldable pocket edition you print double-sided. There is no lesser version of done. Instant PDF download.
 
 Built by someone with ADHD, autism, complex PTSD, and chronic pain from a non-functional shoulder replacement — flexible, shame-free systems were never optional, and this edition adapts that same approach for bodies that need the same grace.
 ```
@@ -294,7 +296,7 @@ Built by someone with ADHD, autism, complex PTSD, and chronic pain from a non-fu
 
 **Page title (SEO):** Adaptive Time Management System — Chronic Pain Planner | [Your Store Name]
 
-**Meta description (≤160 char):** A capacity-based printable planner for chronic pain and low-energy days — tiered Blocks, no "lesser version of done." 14-page instant PDF download.
+**Meta description (≤160 char):** A capacity-based printable planner for chronic pain and low-energy days — tiered Blocks, no "lesser version of done." 15-page instant PDF download.
 
 **Product title:** Time Management System — Adaptive Edition — A Capacity-Based Daily Planner
 
@@ -304,7 +306,7 @@ Built by someone with ADHD, autism, complex PTSD, and chronic pain from a non-fu
 <p>Built on the same Blocks mechanic as the Standard edition, with Hygiene, Body, and a new Doctors & Diagnoses Block rebuilt around <strong>capacity, not calendar</strong>. Pick whichever tier matches your body today — flare, moderate, or higher-capacity. Finishing any tier counts as done.</p>
 <h3>Why I Built This</h3>
 <p>I have ADHD, I'm autistic, I live with complex PTSD, and I also live with chronic pain from a shoulder replacement that's never fully worked. The movable-Block system this is built on is still how I keep my own days from falling apart. This Adaptive edition exists because that same need for flexibility only gets more urgent when your body doesn't cooperate either — a system that can't survive one bad hour was never going to survive a flare day.</p>
-<h3>What's Inside (14 pages, instant PDF download)</h3>
+<h3>What's Inside (15 pages, instant PDF download)</h3>
 <ul>
 <li>Instructions & Overview (Adaptive)</li>
 <li>Blocks (Adaptive) — your task library</li>
