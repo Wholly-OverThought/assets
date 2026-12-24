@@ -9,14 +9,14 @@ When retiring a quote from a page, move it down to "Retired" rather than deletin
 | Page | Quote | Attribution |
 |---|---|---|
 | Instructions | "Winning doesn't always look like winning." | On Small Wins |
-| Overview | "A system is a decision you already made." | On Structure |
-| Blocks | "You just have to close it." | On Evenings |
+| Overview | "A system is a group of decisions you don't have to make again." | On Structure |
+| Blocks | "You don't have to finish the day well. You just have to close it." | On Evenings |
 | Blocks — Adaptive | "The box is small on purpose. Small enough to actually finish." | On Micro Routines |
 | Blocks — Relationships | "Neurodiversity requires schedule flexibility." | On Neurodiversity |
 | Blocks — Blank | "You do your best. God (and Blocks) do the rest." | On Doing Your Part |
-| Blocks — Blank (More) | "The plan is pencil. The showing up is permanent." | On Showing Up |
+| Blocks — Blank (More) | "Your perfect routine builder is Blocks." | On Blocks |
 | Blocks — Blank (Foldable) | "A system is a group of decisions you don't have to make again." | (mantra, no attribution line) |
-| Daily Organizer | "The plan is pencil. The showing up is permanent." | On the Daily Organizer |
+| Daily Organizer | "Plan is pencil. Showing up is permanent." | On the Daily Organizer |
 | Daily Organizer — Foldable | "Neurodiversity requires schedule flexibility." | (mantra, no attribution line) |
 | Body — Adaptive | "The goal was never the workout. It was proving to yourself you still showed up." | On Adaptive Movement |
 | Hygiene — Adaptive | "Some days the win is smaller. It's still a win." | On Adaptive Care |
@@ -64,3 +64,8 @@ Fixed the "God (and Blocks)" quote appearing twice back-to-back on the two Blank
 Added two new single-line mantras from the user's own dictation for the two foldable one-sheet pages: Blocks — Blank (Foldable) now reads "A system is a group of decisions you don't have to make again," and Daily Organizer — Foldable now reads "Neurodiversity requires schedule flexibility" (duplicating Blocks — Relationships' quote by design — different product section, short mantra slot, no separate attribution line there anyway).
 
 Also made all Block-card and blank-fill-in-line borders solid black across blocks.html, blocks-adaptive.html, blocks-relationships.html, blocks-blank.html, blocks-blank-2.html, daily-organizer-foldable.html, and blocks-foldable-blank.html — the dashed/light-gray versions read as faint sketch lines instead of intentional boxes. Fold-crease lines on the two foldable sheets stayed dashed on purpose (different function).
+
+## Note (2026-12-24, round 2)
+User corrected a misread: the "system is a group of decisions..." line belonged on Overview (pg4), not Blocks — Blank (Foldable) — moved there. Also corrected that the Blocks/Check-In quote swap should have kept the "finish the day well" quote whole, not trimmed — restored the full quote on Blocks. Blocks — Blank (More) no longer duplicates Daily Organizer's quote; it now has its own ("Your perfect routine builder is Blocks"). Daily Organizer's quote dropped its two "The"s per the original (previously missed) instruction.
+
+Flagged but not changed: Blocks — Blank (Foldable) (pg11) still carries "A system is a group of decisions you don't have to make again," the same line now also on Overview (pg4) — a cross-section duplicate the user may or may not want resolved.
