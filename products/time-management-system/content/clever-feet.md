@@ -10,15 +10,18 @@ When retiring a quote from a page, move it down to "Retired" rather than deletin
 |---|---|---|
 | Instructions | "Winning doesn't always look like winning." | On Small Wins |
 | Overview | "A system is a decision you already made." | On Structure |
-| Blocks | "Morning is a rehearsal. Evening is the review." | On Practice |
+| Blocks | "You just have to close it." | On Evenings |
 | Blocks — Adaptive | "The box is small on purpose. Small enough to actually finish." | On Micro Routines |
 | Blocks — Relationships | "Neurodiversity requires schedule flexibility." | On Neurodiversity |
-| Blocks — Blank / Blank (More) / Blank (Foldable) | "You do your best. God (and Blocks) do the rest." | On Doing Your Part |
+| Blocks — Blank | "You do your best. God (and Blocks) do the rest." | On Doing Your Part |
+| Blocks — Blank (More) | "The plan is pencil. The showing up is permanent." | On Showing Up |
+| Blocks — Blank (Foldable) | "A system is a group of decisions you don't have to make again." | (mantra, no attribution line) |
 | Daily Organizer | "The plan is pencil. The showing up is permanent." | On the Daily Organizer |
+| Daily Organizer — Foldable | "Neurodiversity requires schedule flexibility." | (mantra, no attribution line) |
 | Body — Adaptive | "The goal was never the workout. It was proving to yourself you still showed up." | On Adaptive Movement |
 | Hygiene — Adaptive | "Some days the win is smaller. It's still a win." | On Adaptive Care |
 | Doctors & Diagnoses | "Managing the illness or injury is the job today. Clock in anyway." | On Illness & Injury |
-| Check-In | "You don't have to finish the day well. You just have to close it." | On Evenings |
+| Check-In | "Morning is a rehearsal. Evening is the review." | On Practice |
 
 ## Bank (not yet used — available for new pages, editions, or rotation)
 
@@ -39,6 +42,9 @@ When retiring a quote from a page, move it down to "Retired" rather than deletin
 - "A blank box isn't empty. It's an invitation." — On Building Your Own (removed everywhere 2026-11-06 per explicit instruction, replaced with "You do your best. God (and Blocks) do the rest.")
 - "You didn't lose touch. You lost the block." — On Relationships (replaced 2026-11-12 with the user's own "A Block delayed is wisdom displayed.")
 - "A Block delayed is wisdom displayed." — On Patience (replaced 2026-11-16 on Blocks — Relationships with "Neurodiversity requires schedule flexibility." — brief life, one revision cycle)
+- "You don't have to finish the day well. You just have to close it." — On Evenings (split 2026-12-24: swapped with Blocks' "Morning is a rehearsal..." so Check-In now carries that line; the back half survives, trimmed, as Blocks' new quote "You just have to close it.")
+- "You do your best. God (and Blocks) do the rest." — On Doing Your Part (retired from Blocks — Blank (More) only, 2026-12-24, to stop it appearing twice back-to-back; still in use on Blocks — Blank itself)
+- "You do your best. God (and Blocks) do the rest." — On Doing Your Part (retired from Blocks — Blank (Foldable), 2026-12-24, replaced with the user's own dictated "A system is a group of decisions you don't have to make again.")
 
 ## Note (2026-11-12)
 User is actively revising all the footer quotes, one or a few at a time. Don't treat "Currently in use" as settled; expect ongoing replacement. Every page in the pack now carries a quote (Daily Organizer didn't have one before — added from the bank). The two single-sheet foldable pages (Daily Organizer — Foldable, Blocks — Blank (Foldable)) use a short one-line mantra in place of a full quote-block, since there's no room for a separate attribution line there.
@@ -49,3 +55,12 @@ Doctors & Diagnoses quote broadened from illness-only to illness/injury per user
 
 ## Note (2026-11-16)
 Fixed a duplicate: the 2026-11-12 pass had put "Morning is a rehearsal..." on both Blocks and Blocks — Adaptive. Blocks keeps it; Blocks — Adaptive reverted to its original "The box is small on purpose..." (un-retired). Blocks — Relationships moved on again after one cycle — the user's own "A Block delayed is wisdom displayed" is retired in favor of "Neurodiversity requires schedule flexibility," tying the Relationships page more directly to the neurodivergent-audience framing that's now shaping the Instructions/listing copy too.
+
+## Note (2026-12-24)
+Per user instruction, swapped the Blocks/Check-In footer quotes: "Morning is a rehearsal. Evening is the review." moved from Blocks to Check-In; Blocks now carries a trimmed "You just have to close it." (the "You don't have to finish the day well" half was dropped — it only paired well with the morning line sitting on the same page).
+
+Fixed the "God (and Blocks)" quote appearing twice back-to-back on the two Blank Blocks pages: Blocks — Blank keeps it, Blocks — Blank (More) now has "The plan is pencil. The showing up is permanent." (already in use on Daily Organizer — intentional, different section, not a flagged duplicate).
+
+Added two new single-line mantras from the user's own dictation for the two foldable one-sheet pages: Blocks — Blank (Foldable) now reads "A system is a group of decisions you don't have to make again," and Daily Organizer — Foldable now reads "Neurodiversity requires schedule flexibility" (duplicating Blocks — Relationships' quote by design — different product section, short mantra slot, no separate attribution line there anyway).
+
+Also made all Block-card and blank-fill-in-line borders solid black across blocks.html, blocks-adaptive.html, blocks-relationships.html, blocks-blank.html, blocks-blank-2.html, daily-organizer-foldable.html, and blocks-foldable-blank.html — the dashed/light-gray versions read as faint sketch lines instead of intentional boxes. Fold-crease lines on the two foldable sheets stayed dashed on purpose (different function).
