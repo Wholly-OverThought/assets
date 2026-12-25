@@ -1,12 +1,12 @@
-# Listing Copy — RoutineBlocks
+# Listing Copy — Divergent-FlexiBlocks
 
-Draft. Price is still provisional, and the actual product files (page footers, cover art, build script) still say "Time Management System" — this doc covers the listing/marketing copy only. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 12 pages, Adaptive = 15 pages).
+Draft. Price is still provisional. Built from the same voice as `clever-feet.md` (clever, true, a little wry — not motivational-poster language) and from what's actually in the two PDFs as of this draft (Standard = 12 pages, Adaptive = 15 pages).
 
 **Decided:**
 1. ~~One listing or two?~~ **Two separate listings** — confirmed. Standard and Adaptive stay distinct products rather than variants of one listing, so nobody buys the wrong one by accident or misses that the other exists.
 2. ~~Price~~ **$12 each**, working number — you're still researching this, so treat it as provisional, not final. Updated both editions below to $12 (Adaptive was drafted at $14; dropped to match).
 3. ~~Origin story~~ **Included.** Both editions now carry a "Why I Built This" section (Gumroad in full, Etsy condensed) using the diagnosis-based story — ADHD, autism/Asperger's, complex PTSD, the prison origin, the micro-routines, the shame-as-identity framing. The 1999 incident stays out of all public copy per your call; it's logged privately in the project notes only.
-4. ~~Naming~~ **RoutineBlocks** — working name, used as the product name throughout this doc ("for now," per your call — easy to swap later since it's just find/replace across this file). "Time Management System" survives as a lowercase descriptive phrase in SEO-facing spots (Etsy title, Shopify meta) since it's a real search term worth keeping, just not the brand name anymore.
+4. ~~Naming~~ **Divergent-FlexiBlocks** — the product name, now in the PDFs, cover and build script as well as this doc. (Replaces "Time Management System" and the interim "RoutineBlocks.") "Time Management System" survives only as a descriptive phrase in SEO-facing spots (Etsy title, Shopify page title), since it's a real search term. Trademark check still to do before listing: FLEXIBLOX is reported as a live registration for toys (Class 28).
 5. ~~Download contents~~ **One merged PDF per edition, nothing else.** No per-page files — you're right that a buyer can already print a specific page range from one PDF, so separate files add a support burden (more files to keep in sync) without adding anything a buyer can't already do. Each listing delivers its own edition's PDF only; no automatic both-editions bundle file.
 6. ~~Bundle pricing~~ **$5 add-on to get the other edition** — buy one at $12, add the other for $5 more ($17 total instead of $24). Mechanics differ by platform — see "Bundle Offer" below.
 
@@ -47,7 +47,7 @@ Already own the other edition? Add it for just $5 more at checkout.
 
 ## Core copy
 
-**Title:** RoutineBlocks — A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
+**Title:** Divergent-FlexiBlocks — A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
 
 **Price:** $12 *(working number — you're still researching pricing)*
 
@@ -67,7 +67,7 @@ A printable daily system built around Blocks — small, movable groups of tasks 
 
 **gumroad_description** (markdown):
 ```
-# RoutineBlocks
+# Divergent-FlexiBlocks
 
 **A flexible, guilt-free daily system built on movable Blocks**
 
@@ -127,11 +127,11 @@ Grouping related tasks together makes each one easier to remember and easier to 
 
 ## Etsy
 
-**etsy_title:** RoutineBlocks — Flexible Daily Planner PDF | Printable Time Management System | ADHD-Friendly Movable Task Blocks | Digital Download
+**etsy_title:** Divergent-FlexiBlocks — Flexible Daily Planner PDF | Printable Time Management System | ADHD-Friendly Movable Task Blocks | Digital Download
 
 **etsy_description:**
 ```
-ROUTINEBLOCKS
+DIVERGENT-FLEXIBLOCKS
 A Flexible, Guilt-Free Daily Planner Built on Movable Blocks
 
 Most planners assume a perfect day. This one doesn't. It's built around Blocks — small groups of concrete tasks you rearrange instead of abandon when the day goes sideways. A moved Block is not a missed Block.
@@ -178,11 +178,11 @@ A 12-page printable system built around Blocks — small groups of concrete task
 
 ## Shopify
 
-**Page title (SEO):** RoutineBlocks — A Flexible Printable Time Management System | [Your Store Name]
+**Page title (SEO):** Divergent-FlexiBlocks — A Flexible Printable Time Management System | [Your Store Name]
 
 **Meta description (≤160 char):** A printable daily system built on movable Blocks — rearrange your day instead of abandoning it. 12-page instant PDF download, print at home.
 
-**Product title:** RoutineBlocks — A Flexible, Guilt-Free Daily Planner
+**Product title:** Divergent-FlexiBlocks — A Flexible, Guilt-Free Daily Planner
 
 **Body (HTML-lite):**
 ```html
@@ -212,7 +212,7 @@ A 12-page printable system built around Blocks — small groups of concrete task
 
 ## Core copy
 
-**Title:** RoutineBlocks — Adaptive Edition — A Capacity-Based Daily Planner for Chronic Pain & Low-Energy Days
+**Title:** Divergent-FlexiBlocks — Adaptive Edition — A Capacity-Based Daily Planner for Chronic Pain & Low-Energy Days
 
 **Price:** $12 *(working number, matched to Standard — you're still researching pricing)*
 
@@ -232,7 +232,7 @@ The same Blocks system, rebuilt for bodies that don't run on a fixed schedule. H
 
 **gumroad_description** (markdown):
 ```
-# RoutineBlocks — Adaptive Edition
+# Divergent-FlexiBlocks — Adaptive Edition
 
 **A capacity-based daily system for chronic pain, limited mobility, or a body that doesn't run on a fixed schedule**
 
@@ -275,11 +275,11 @@ Already own the Standard edition? Add this one for just $5 more at checkout.
 
 ## Etsy
 
-**etsy_title:** RoutineBlocks Adaptive — Chronic Illness Planner PDF | Pacing Planner for Chronic Pain & Low Energy | Digital Download
+**etsy_title:** Divergent-FlexiBlocks Adaptive — Chronic Illness Planner PDF | Pacing Planner for Chronic Pain & Low Energy | Digital Download
 
 **etsy_description:**
 ```
-ROUTINEBLOCKS — ADAPTIVE EDITION
+DIVERGENT-FLEXIBLOCKS — ADAPTIVE EDITION
 A Capacity-Based Daily Planner for Chronic Pain, Limited Mobility, or a Body That Doesn't Run on a Fixed Schedule
 
 Built on the same movable-Block system as our Standard edition, but Hygiene, Body, and a new Doctors & Diagnoses Block are tiered by capacity, not calendar. Pick whichever tier matches your body today — finishing any tier counts as done. There is no lesser version of done.
@@ -323,11 +323,11 @@ Built by someone with ADHD, autism, complex PTSD, and chronic pain from a non-fu
 
 ## Shopify
 
-**Page title (SEO):** RoutineBlocks Adaptive — A Time Management System for Chronic Pain | [Your Store Name]
+**Page title (SEO):** Divergent-FlexiBlocks Adaptive — A Time Management System for Chronic Pain | [Your Store Name]
 
 **Meta description (≤160 char):** A capacity-based printable planner for chronic pain and low-energy days — tiered Blocks, no "lesser version of done." 15-page instant PDF download.
 
-**Product title:** RoutineBlocks — Adaptive Edition — A Capacity-Based Daily Planner
+**Product title:** Divergent-FlexiBlocks — Adaptive Edition — A Capacity-Based Daily Planner
 
 **Body (HTML-lite):**
 ```html

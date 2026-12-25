@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-build_merged_packs.py — Assembles the Standard and Adaptive Time Management
-System packs from individually-rendered page PDFs, then overlays page
+build_merged_packs.py — Assembles the Standard and Adaptive Divergent-FlexiBlocks
+packs from individually-rendered page PDFs, then overlays page
 numbers and a 4-step mini-map ("Set Up / Blocks / Daily Use / Check-In")
 on every page.
 
@@ -112,5 +112,5 @@ def build_pack(manifest, out_name, title):
 
 
 if __name__ == "__main__":
-    build_pack(STANDARD_MANIFEST, "time-management-system-v1.pdf", "Time Management System")
-    build_pack(ADAPTIVE_MANIFEST, "time-management-system-adaptive-v1.pdf", "Time Management System - Adaptive Edition")
+    build_pack(STANDARD_MANIFEST, "divergent-flexiblocks-v1.pdf", "Divergent-FlexiBlocks")
+    build_pack(ADAPTIVE_MANIFEST, "divergent-flexiblocks-adaptive-v1.pdf", "Divergent-FlexiBlocks - Adaptive Edition")
